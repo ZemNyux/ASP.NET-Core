@@ -37,5 +37,7 @@
 - [AspNetCoreRazor](https://github.com/ZemNyux/AspNetCoreRazor) / [RazerPages1](https://github.com/ZemNyux/RazerPages1) — Razor Pages
 - [Session](https://github.com/ZemNyux/Session) — куки и сессии
 - [StoringPassword](https://github.com/ZemNyux/StoringPassword) — безопасность паролей
+- [AspNetCoreInjection](https://github.com/ZemNyux/AspNetCoreInjection) — SQL-инъекции и защита (тема 17)
+- [Asp.Net_Logging](https://github.com/ZemNyux/Asp.Net_Logging) — слоистая архитектура: Web API + React-клиент
 - [Swagger-UI](https://github.com/ZemNyux/Swagger-UI) — документация API
-- [Soccer.Pagination](https://github.com/ZemNyux/Soccer.Pagination) — пагинация, слоистая архитектура
+- [CSharp](https://github.com/ZemNyux/CSharp) — база C# и ООП (консольные проекты, Online Store)
